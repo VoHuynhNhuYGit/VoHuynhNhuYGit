@@ -24,7 +24,7 @@
   <tr><td>Version control</td><td><img src="https://img.shields.io/badge/Git-22396F?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-22396F?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"></td></tr>
 </table>
 
-<h2>&mdash; Selected projects</h2>
+<h2>&mdash; Projects</h2>
 <table>
   <tr><th>Project</th><th>Overview</th><th>Focus</th></tr>
   <tr><td><strong>CleanFoodAI</strong></td><td>Exploring AI-powered food recognition, calorie estimation and nutrition tracking in a mobile application.</td><td>Flutter &middot; Dart &middot; AI</td></tr>
