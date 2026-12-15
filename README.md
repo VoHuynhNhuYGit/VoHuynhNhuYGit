@@ -60,9 +60,9 @@
 <h2 align="center">Vietnam Time — UTC+7</h2>
 
 <p align="center">
-  <a href="https://YOUR-PROJECT.vercel.app/api/clock?live=1">
+  <a href="https://vohuynhnhuygit.vercel.app/api/clock?live=1">
     <img
-      src="https://YOUR-PROJECT.vercel.app/api/clock"
+      src="https://vohuynhnhuygit.vercel.app/api/clock"
       alt="Vietnam Time"
       width="520"
     />
