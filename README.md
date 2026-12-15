@@ -10,12 +10,12 @@
   </p>
 </div>
 
-<h2>01 &mdash; About me</h2>
+<h2>&mdash; About me</h2>
 <p>Hi, I'm <strong>Vo Huynh Nhu Y</strong>, an <strong>Information Technology student at Ho Chi Minh City University of Technology (HUTECH)</strong> in Vietnam.</p>
 <p>I'm interested in software engineering, mobile development and artificial intelligence. I enjoy exploring how technology can solve practical problems through intuitive interfaces, thoughtful architecture and maintainable code.</p>
 <p><strong>Current focus:</strong> Flutter applications &middot; AI-powered systems &middot; Database design</p>
 
-<h2>02 &mdash; Technology stack</h2>
+<h2>&mdash; Technology stack</h2>
 <table>
   <tr><th>Area</th><th>Technologies</th></tr>
   <tr><td>Mobile development</td><td><img src="https://img.shields.io/badge/Flutter-22396F?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-22396F?style=flat-square&amp;logo=dart&amp;logoColor=white" alt="Dart"></td></tr>
@@ -24,7 +24,7 @@
   <tr><td>Version control</td><td><img src="https://img.shields.io/badge/Git-22396F?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-22396F?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"></td></tr>
 </table>
 
-<h2>03 &mdash; Selected projects</h2>
+<h2>&mdash; Selected projects</h2>
 <table>
   <tr><th>Project</th><th>Overview</th><th>Focus</th></tr>
   <tr><td><strong>CleanFoodAI</strong></td><td>Exploring AI-powered food recognition, calorie estimation and nutrition tracking in a mobile application.</td><td>Flutter &middot; Dart &middot; AI</td></tr>
@@ -32,14 +32,14 @@
 </table>
 <p><a href="https://github.com/VoHuynhNhuYGit?tab=repositories">Explore my repositories &rarr;</a></p>
 
-<h2>04 &mdash; GitHub activity</h2>
+<h2>&mdash; GitHub activity</h2>
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=VoHuynhNhuYGit&amp;show_icons=true&amp;hide_border=true&amp;bg_color=22396F&amp;title_color=FFFFFF&amp;icon_color=AFC6FF&amp;text_color=DCE6F8" alt="GitHub statistics" width="48%">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VoHuynhNhuYGit&amp;layout=compact&amp;hide_border=true&amp;bg_color=22396F&amp;title_color=FFFFFF&amp;text_color=DCE6F8" alt="Most used languages" width="48%">
 </div>
 <p><a href="https://github.com/VoHuynhNhuYGit#js-contribution-activity">View my GitHub contributions &rarr;</a></p>
 
-<h2>05 &mdash; Let's connect</h2>
+<h2>&mdash; Let's connect</h2>
 <p align="center"><a href="https://github.com/VoHuynhNhuYGit"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-22396F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow on GitHub"></a></p>
 <hr>
 <p align="center"><em>Design with purpose. Build with passion.</em></p>
