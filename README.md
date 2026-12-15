@@ -67,7 +67,3 @@
 
 <hr/>
 
-<p align="center">
-  <i>Design with purpose. Build with passion.</i>
-</p>
-
