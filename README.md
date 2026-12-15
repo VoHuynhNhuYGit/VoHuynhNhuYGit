@@ -40,7 +40,7 @@
 <p><a href="https://github.com/VoHuynhNhuYGit#js-contribution-activity">View my GitHub contributions &rarr;</a></p>
 
 
-<h2>05 — Let's connect</h2>
+<h2> — Let's connect</h2>
 
 <p align="center">
   Let's connect, collaborate and build something meaningful.
@@ -57,9 +57,24 @@
     <img src="https://img.shields.io/badge/Gmail-22396F?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
+<h2 align="center">Vietnam Time — UTC+7</h2>
 
+<p align="center">
+  <a href="https://YOUR-PROJECT.vercel.app/api/clock?live=1">
+    <img
+      src="https://YOUR-PROJECT.vercel.app/api/clock"
+      alt="Vietnam Time"
+      width="520"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <i>Make every second count.</i>
+</p>
 <hr/>
 
 <p align="center">
   <i>Design with purpose. Build with passion.</i>
 </p>
+
