@@ -39,7 +39,27 @@
 </div>
 <p><a href="https://github.com/VoHuynhNhuYGit#js-contribution-activity">View my GitHub contributions &rarr;</a></p>
 
-<h2>&mdash; Let's connect</h2>
-<p align="center"><a href="https://github.com/VoHuynhNhuYGit"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-22396F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow on GitHub"></a></p>
-<hr>
-<p align="center"><em>Design with purpose. Build with passion.</em></p>
+
+<h2>05 — Let's connect</h2>
+
+<p align="center">
+  Let's connect, collaborate and build something meaningful.
+</p>
+
+<p align="center">
+  <a href="https://github.com/VoHuynhNhuYGit">
+    <img src="https://img.shields.io/badge/GitHub-22396F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.facebook.com/y.vohuynhnhu83">
+    <img src="https://img.shields.io/badge/Facebook-22396F?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+  </a>
+  <a href="mailto:huynhnhuyvo@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-22396F?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</p>
+
+<hr/>
+
+<p align="center">
+  <i>Design with purpose. Build with passion.</i>
+</p>
