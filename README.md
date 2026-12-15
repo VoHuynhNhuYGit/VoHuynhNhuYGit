@@ -65,9 +65,6 @@
   </a>
 </p>
 
-<p align="center">
-  <i>Make every second count.</i>
-</p>
 <hr/>
 
 <p align="center">
