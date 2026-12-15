@@ -61,11 +61,7 @@
 
 <p align="center">
   <a href="https://vohuynhnhuygit.vercel.app/api/clock?live=1">
-    <img
-      src="https://vohuynhnhuygit.vercel.app/api/clock"
-      alt="Vietnam Time"
-      width="520"
-    />
+    <img src="https://vohuynhnhuygit.vercel.app/api/clock" alt="Vietnam Time" width="520"/>
   </a>
 </p>
 
