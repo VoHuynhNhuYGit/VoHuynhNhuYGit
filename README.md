@@ -34,7 +34,6 @@
 
 <h2>&mdash; GitHub activity</h2>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VoHuynhNhuYGit&amp;show_icons=true&amp;hide_border=true&amp;bg_color=22396F&amp;title_color=FFFFFF&amp;icon_color=AFC6FF&amp;text_color=DCE6F8" alt="GitHub statistics" width="48%">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VoHuynhNhuYGit&amp;layout=compact&amp;hide_border=true&amp;bg_color=22396F&amp;title_color=FFFFFF&amp;text_color=DCE6F8" alt="Most used languages" width="48%">
 </div>
 <p><a href="https://github.com/VoHuynhNhuYGit#js-contribution-activity">View my GitHub contributions &rarr;</a></p>
